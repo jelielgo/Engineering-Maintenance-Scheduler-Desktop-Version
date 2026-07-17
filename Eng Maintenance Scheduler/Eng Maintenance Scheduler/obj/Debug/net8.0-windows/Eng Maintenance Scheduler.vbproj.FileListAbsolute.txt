@@ -1,0 +1,148 @@
+D:\Programs Solution\Program Solution\Desktop Program\Eng Maintenance Scheduler\Eng Maintenance Scheduler\Eng Maintenance Scheduler\bin\Debug\net8.0-windows\Eng Maintenance Scheduler.exe
+D:\Programs Solution\Program Solution\Desktop Program\Eng Maintenance Scheduler\Eng Maintenance Scheduler\Eng Maintenance Scheduler\bin\Debug\net8.0-windows\Eng Maintenance Scheduler.deps.json
+D:\Programs Solution\Program Solution\Desktop Program\Eng Maintenance Scheduler\Eng Maintenance Scheduler\Eng Maintenance Scheduler\bin\Debug\net8.0-windows\Eng Maintenance Scheduler.runtimeconfig.json
+D:\Programs Solution\Program Solution\Desktop Program\Eng Maintenance Scheduler\Eng Maintenance Scheduler\Eng Maintenance Scheduler\bin\Debug\net8.0-windows\Eng Maintenance Scheduler.dll
+D:\Programs Solution\Program Solution\Desktop Program\Eng Maintenance Scheduler\Eng Maintenance Scheduler\Eng Maintenance Scheduler\bin\Debug\net8.0-windows\Eng Maintenance Scheduler.pdb
+D:\Programs Solution\Program Solution\Desktop Program\Eng Maintenance Scheduler\Eng Maintenance Scheduler\Eng Maintenance Scheduler\bin\Debug\net8.0-windows\Microsoft.Bcl.Cryptography.dll
+D:\Programs Solution\Program Solution\Desktop Program\Eng Maintenance Scheduler\Eng Maintenance Scheduler\Eng Maintenance Scheduler\bin\Debug\net8.0-windows\Microsoft.Data.SqlClient.dll
+D:\Programs Solution\Program Solution\Desktop Program\Eng Maintenance Scheduler\Eng Maintenance Scheduler\Eng Maintenance Scheduler\bin\Debug\net8.0-windows\Microsoft.Data.SqlClient.Extensions.Abstractions.dll
+D:\Programs Solution\Program Solution\Desktop Program\Eng Maintenance Scheduler\Eng Maintenance Scheduler\Eng Maintenance Scheduler\bin\Debug\net8.0-windows\Microsoft.Data.SqlClient.Internal.Logging.dll
+D:\Programs Solution\Program Solution\Desktop Program\Eng Maintenance Scheduler\Eng Maintenance Scheduler\Eng Maintenance Scheduler\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Abstractions.dll
+D:\Programs Solution\Program Solution\Desktop Program\Eng Maintenance Scheduler\Eng Maintenance Scheduler\Eng Maintenance Scheduler\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Memory.dll
+D:\Programs Solution\Program Solution\Desktop Program\Eng Maintenance Scheduler\Eng Maintenance Scheduler\Eng Maintenance Scheduler\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\Programs Solution\Program Solution\Desktop Program\Eng Maintenance Scheduler\Eng Maintenance Scheduler\Eng Maintenance Scheduler\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+D:\Programs Solution\Program Solution\Desktop Program\Eng Maintenance Scheduler\Eng Maintenance Scheduler\Eng Maintenance Scheduler\bin\Debug\net8.0-windows\Microsoft.Extensions.Options.dll
+D:\Programs Solution\Program Solution\Desktop Program\Eng Maintenance Scheduler\Eng Maintenance Scheduler\Eng Maintenance Scheduler\bin\Debug\net8.0-windows\Microsoft.Extensions.Primitives.dll
+D:\Programs Solution\Program Solution\Desktop Program\Eng Maintenance Scheduler\Eng Maintenance Scheduler\Eng Maintenance Scheduler\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Abstractions.dll
+D:\Programs Solution\Program Solution\Desktop Program\Eng Maintenance Scheduler\Eng Maintenance Scheduler\Eng Maintenance Scheduler\bin\Debug\net8.0-windows\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\Programs Solution\Program Solution\Desktop Program\Eng Maintenance Scheduler\Eng Maintenance Scheduler\Eng Maintenance Scheduler\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Logging.dll
+D:\Programs Solution\Program Solution\Desktop Program\Eng Maintenance Scheduler\Eng Maintenance Scheduler\Eng Maintenance Scheduler\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.dll
+D:\Programs Solution\Program Solution\Desktop Program\Eng Maintenance Scheduler\Eng Maintenance Scheduler\Eng Maintenance Scheduler\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\Programs Solution\Program Solution\Desktop Program\Eng Maintenance Scheduler\Eng Maintenance Scheduler\Eng Maintenance Scheduler\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Tokens.dll
+D:\Programs Solution\Program Solution\Desktop Program\Eng Maintenance Scheduler\Eng Maintenance Scheduler\Eng Maintenance Scheduler\bin\Debug\net8.0-windows\Microsoft.SqlServer.Server.dll
+D:\Programs Solution\Program Solution\Desktop Program\Eng Maintenance Scheduler\Eng Maintenance Scheduler\Eng Maintenance Scheduler\bin\Debug\net8.0-windows\System.Configuration.ConfigurationManager.dll
+D:\Programs Solution\Program Solution\Desktop Program\Eng Maintenance Scheduler\Eng Maintenance Scheduler\Eng Maintenance Scheduler\bin\Debug\net8.0-windows\System.Diagnostics.EventLog.dll
+D:\Programs Solution\Program Solution\Desktop Program\Eng Maintenance Scheduler\Eng Maintenance Scheduler\Eng Maintenance Scheduler\bin\Debug\net8.0-windows\System.IdentityModel.Tokens.Jwt.dll
+D:\Programs Solution\Program Solution\Desktop Program\Eng Maintenance Scheduler\Eng Maintenance Scheduler\Eng Maintenance Scheduler\bin\Debug\net8.0-windows\System.Security.Cryptography.Pkcs.dll
+D:\Programs Solution\Program Solution\Desktop Program\Eng Maintenance Scheduler\Eng Maintenance Scheduler\Eng Maintenance Scheduler\bin\Debug\net8.0-windows\cs\Microsoft.Data.SqlClient.resources.dll
+D:\Programs Solution\Program Solution\Desktop Program\Eng Maintenance Scheduler\Eng Maintenance Scheduler\Eng Maintenance Scheduler\bin\Debug\net8.0-windows\de\Microsoft.Data.SqlClient.resources.dll
+D:\Programs Solution\Program Solution\Desktop Program\Eng Maintenance Scheduler\Eng Maintenance Scheduler\Eng Maintenance Scheduler\bin\Debug\net8.0-windows\es\Microsoft.Data.SqlClient.resources.dll
+D:\Programs Solution\Program Solution\Desktop Program\Eng Maintenance Scheduler\Eng Maintenance Scheduler\Eng Maintenance Scheduler\bin\Debug\net8.0-windows\fr\Microsoft.Data.SqlClient.resources.dll
+D:\Programs Solution\Program Solution\Desktop Program\Eng Maintenance Scheduler\Eng Maintenance Scheduler\Eng Maintenance Scheduler\bin\Debug\net8.0-windows\it\Microsoft.Data.SqlClient.resources.dll
+D:\Programs Solution\Program Solution\Desktop Program\Eng Maintenance Scheduler\Eng Maintenance Scheduler\Eng Maintenance Scheduler\bin\Debug\net8.0-windows\ja\Microsoft.Data.SqlClient.resources.dll
+D:\Programs Solution\Program Solution\Desktop Program\Eng Maintenance Scheduler\Eng Maintenance Scheduler\Eng Maintenance Scheduler\bin\Debug\net8.0-windows\ko\Microsoft.Data.SqlClient.resources.dll
+D:\Programs Solution\Program Solution\Desktop Program\Eng Maintenance Scheduler\Eng Maintenance Scheduler\Eng Maintenance Scheduler\bin\Debug\net8.0-windows\pl\Microsoft.Data.SqlClient.resources.dll
+D:\Programs Solution\Program Solution\Desktop Program\Eng Maintenance Scheduler\Eng Maintenance Scheduler\Eng Maintenance Scheduler\bin\Debug\net8.0-windows\pt-BR\Microsoft.Data.SqlClient.resources.dll
+D:\Programs Solution\Program Solution\Desktop Program\Eng Maintenance Scheduler\Eng Maintenance Scheduler\Eng Maintenance Scheduler\bin\Debug\net8.0-windows\ru\Microsoft.Data.SqlClient.resources.dll
+D:\Programs Solution\Program Solution\Desktop Program\Eng Maintenance Scheduler\Eng Maintenance Scheduler\Eng Maintenance Scheduler\bin\Debug\net8.0-windows\tr\Microsoft.Data.SqlClient.resources.dll
+D:\Programs Solution\Program Solution\Desktop Program\Eng Maintenance Scheduler\Eng Maintenance Scheduler\Eng Maintenance Scheduler\bin\Debug\net8.0-windows\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+D:\Programs Solution\Program Solution\Desktop Program\Eng Maintenance Scheduler\Eng Maintenance Scheduler\Eng Maintenance Scheduler\bin\Debug\net8.0-windows\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+D:\Programs Solution\Program Solution\Desktop Program\Eng Maintenance Scheduler\Eng Maintenance Scheduler\Eng Maintenance Scheduler\bin\Debug\net8.0-windows\runtimes\unix\lib\net8.0\Microsoft.Data.SqlClient.dll
+D:\Programs Solution\Program Solution\Desktop Program\Eng Maintenance Scheduler\Eng Maintenance Scheduler\Eng Maintenance Scheduler\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\Microsoft.Data.SqlClient.dll
+D:\Programs Solution\Program Solution\Desktop Program\Eng Maintenance Scheduler\Eng Maintenance Scheduler\Eng Maintenance Scheduler\bin\Debug\net8.0-windows\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Programs Solution\Program Solution\Desktop Program\Eng Maintenance Scheduler\Eng Maintenance Scheduler\Eng Maintenance Scheduler\bin\Debug\net8.0-windows\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Programs Solution\Program Solution\Desktop Program\Eng Maintenance Scheduler\Eng Maintenance Scheduler\Eng Maintenance Scheduler\bin\Debug\net8.0-windows\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Programs Solution\Program Solution\Desktop Program\Eng Maintenance Scheduler\Eng Maintenance Scheduler\Eng Maintenance Scheduler\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Diagnostics.EventLog.dll
+D:\Programs Solution\Program Solution\Desktop Program\Eng Maintenance Scheduler\Eng Maintenance Scheduler\Eng Maintenance Scheduler\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Security.Cryptography.Pkcs.dll
+D:\Programs Solution\Program Solution\Desktop Program\Eng Maintenance Scheduler\Eng Maintenance Scheduler\Eng Maintenance Scheduler\obj\Debug\net8.0-windows\Eng Maintenance Scheduler.vbproj.AssemblyReference.cache
+D:\Programs Solution\Program Solution\Desktop Program\Eng Maintenance Scheduler\Eng Maintenance Scheduler\Eng Maintenance Scheduler\obj\Debug\net8.0-windows\Eng_Maintenance_Scheduler.frmAddSchedule.resources
+D:\Programs Solution\Program Solution\Desktop Program\Eng Maintenance Scheduler\Eng Maintenance Scheduler\Eng Maintenance Scheduler\obj\Debug\net8.0-windows\Eng_Maintenance_Scheduler.frmAddUser.resources
+D:\Programs Solution\Program Solution\Desktop Program\Eng Maintenance Scheduler\Eng Maintenance Scheduler\Eng Maintenance Scheduler\obj\Debug\net8.0-windows\Eng_Maintenance_Scheduler.frmAsset.resources
+D:\Programs Solution\Program Solution\Desktop Program\Eng Maintenance Scheduler\Eng Maintenance Scheduler\Eng Maintenance Scheduler\obj\Debug\net8.0-windows\Eng_Maintenance_Scheduler.frmClassMaintenance.resources
+D:\Programs Solution\Program Solution\Desktop Program\Eng Maintenance Scheduler\Eng Maintenance Scheduler\Eng Maintenance Scheduler\obj\Debug\net8.0-windows\Eng_Maintenance_Scheduler.frmDashboard.resources
+D:\Programs Solution\Program Solution\Desktop Program\Eng Maintenance Scheduler\Eng Maintenance Scheduler\Eng Maintenance Scheduler\obj\Debug\net8.0-windows\Eng_Maintenance_Scheduler.frmEditClass_Classification.resources
+D:\Programs Solution\Program Solution\Desktop Program\Eng Maintenance Scheduler\Eng Maintenance Scheduler\Eng Maintenance Scheduler\obj\Debug\net8.0-windows\Eng_Maintenance_Scheduler.frmEditUser.resources
+D:\Programs Solution\Program Solution\Desktop Program\Eng Maintenance Scheduler\Eng Maintenance Scheduler\Eng Maintenance Scheduler\obj\Debug\net8.0-windows\Eng_Maintenance_Scheduler.frmLogin.resources
+D:\Programs Solution\Program Solution\Desktop Program\Eng Maintenance Scheduler\Eng Maintenance Scheduler\Eng Maintenance Scheduler\obj\Debug\net8.0-windows\Eng_Maintenance_Scheduler.frmMain.resources
+D:\Programs Solution\Program Solution\Desktop Program\Eng Maintenance Scheduler\Eng Maintenance Scheduler\Eng Maintenance Scheduler\obj\Debug\net8.0-windows\Eng_Maintenance_Scheduler.frmSchedule.resources
+D:\Programs Solution\Program Solution\Desktop Program\Eng Maintenance Scheduler\Eng Maintenance Scheduler\Eng Maintenance Scheduler\obj\Debug\net8.0-windows\Eng_Maintenance_Scheduler.frmScheduleDetails.resources
+D:\Programs Solution\Program Solution\Desktop Program\Eng Maintenance Scheduler\Eng Maintenance Scheduler\Eng Maintenance Scheduler\obj\Debug\net8.0-windows\Eng_Maintenance_Scheduler.frmUserMaintenance.resources
+D:\Programs Solution\Program Solution\Desktop Program\Eng Maintenance Scheduler\Eng Maintenance Scheduler\Eng Maintenance Scheduler\obj\Debug\net8.0-windows\Eng_Maintenance_Scheduler.Resources.resources
+D:\Programs Solution\Program Solution\Desktop Program\Eng Maintenance Scheduler\Eng Maintenance Scheduler\Eng Maintenance Scheduler\obj\Debug\net8.0-windows\Eng_Maintenance_Scheduler.RoundedTextBox.RoundedTextBox.resources
+D:\Programs Solution\Program Solution\Desktop Program\Eng Maintenance Scheduler\Eng Maintenance Scheduler\Eng Maintenance Scheduler\obj\Debug\net8.0-windows\Eng Maintenance Scheduler.vbproj.GenerateResource.cache
+D:\Programs Solution\Program Solution\Desktop Program\Eng Maintenance Scheduler\Eng Maintenance Scheduler\Eng Maintenance Scheduler\obj\Debug\net8.0-windows\Eng Maintenance Scheduler.GeneratedMSBuildEditorConfig.editorconfig
+D:\Programs Solution\Program Solution\Desktop Program\Eng Maintenance Scheduler\Eng Maintenance Scheduler\Eng Maintenance Scheduler\obj\Debug\net8.0-windows\Eng Maintenance Scheduler.AssemblyInfoInputs.cache
+D:\Programs Solution\Program Solution\Desktop Program\Eng Maintenance Scheduler\Eng Maintenance Scheduler\Eng Maintenance Scheduler\obj\Debug\net8.0-windows\Eng Maintenance Scheduler.AssemblyInfo.vb
+D:\Programs Solution\Program Solution\Desktop Program\Eng Maintenance Scheduler\Eng Maintenance Scheduler\Eng Maintenance Scheduler\obj\Debug\net8.0-windows\Eng Maintenance Scheduler.vbproj.CoreCompileInputs.cache
+D:\Programs Solution\Program Solution\Desktop Program\Eng Maintenance Scheduler\Eng Maintenance Scheduler\Eng Maintenance Scheduler\obj\Debug\net8.0-windows\Eng Main.278DCB4E.Up2Date
+D:\Programs Solution\Program Solution\Desktop Program\Eng Maintenance Scheduler\Eng Maintenance Scheduler\Eng Maintenance Scheduler\obj\Debug\net8.0-windows\Eng Maintenance Scheduler.dll
+D:\Programs Solution\Program Solution\Desktop Program\Eng Maintenance Scheduler\Eng Maintenance Scheduler\Eng Maintenance Scheduler\obj\Debug\net8.0-windows\refint\Eng Maintenance Scheduler.dll
+D:\Programs Solution\Program Solution\Desktop Program\Eng Maintenance Scheduler\Eng Maintenance Scheduler\Eng Maintenance Scheduler\obj\Debug\net8.0-windows\Eng Maintenance Scheduler.pdb
+D:\Programs Solution\Program Solution\Desktop Program\Eng Maintenance Scheduler\Eng Maintenance Scheduler\Eng Maintenance Scheduler\obj\Debug\net8.0-windows\Eng Maintenance Scheduler.genruntimeconfig.cache
+D:\Programs Solution\Program Solution\Desktop Program\Eng Maintenance Scheduler\Eng Maintenance Scheduler\Eng Maintenance Scheduler\obj\Debug\net8.0-windows\ref\Eng Maintenance Scheduler.dll
+D:\Programs Solution\Program Solution\Desktop Program\Eng Maintenance Scheduler\Eng Maintenance Scheduler\Eng Maintenance Scheduler\obj\Debug\net8.0-windows\Eng_Maintenance_Scheduler.frmHistory.resources
+D:\Programs Solution\Program Solution\Desktop Program\Eng Maintenance Scheduler\Eng Maintenance Scheduler\Eng Maintenance Scheduler\obj\Debug\net8.0-windows\Eng_Maintenance_Scheduler.frmAddClass_Classification.resources
+D:\Github\Engineering-Maintenance-Scheduler-Desktop-Version\Eng Maintenance Scheduler\Eng Maintenance Scheduler\bin\Debug\net8.0-windows\Eng Maintenance Scheduler.exe
+D:\Github\Engineering-Maintenance-Scheduler-Desktop-Version\Eng Maintenance Scheduler\Eng Maintenance Scheduler\bin\Debug\net8.0-windows\Eng Maintenance Scheduler.deps.json
+D:\Github\Engineering-Maintenance-Scheduler-Desktop-Version\Eng Maintenance Scheduler\Eng Maintenance Scheduler\bin\Debug\net8.0-windows\Eng Maintenance Scheduler.runtimeconfig.json
+D:\Github\Engineering-Maintenance-Scheduler-Desktop-Version\Eng Maintenance Scheduler\Eng Maintenance Scheduler\bin\Debug\net8.0-windows\Eng Maintenance Scheduler.dll
+D:\Github\Engineering-Maintenance-Scheduler-Desktop-Version\Eng Maintenance Scheduler\Eng Maintenance Scheduler\bin\Debug\net8.0-windows\Eng Maintenance Scheduler.pdb
+D:\Github\Engineering-Maintenance-Scheduler-Desktop-Version\Eng Maintenance Scheduler\Eng Maintenance Scheduler\bin\Debug\net8.0-windows\Microsoft.Bcl.Cryptography.dll
+D:\Github\Engineering-Maintenance-Scheduler-Desktop-Version\Eng Maintenance Scheduler\Eng Maintenance Scheduler\bin\Debug\net8.0-windows\Microsoft.Data.SqlClient.dll
+D:\Github\Engineering-Maintenance-Scheduler-Desktop-Version\Eng Maintenance Scheduler\Eng Maintenance Scheduler\bin\Debug\net8.0-windows\Microsoft.Data.SqlClient.Extensions.Abstractions.dll
+D:\Github\Engineering-Maintenance-Scheduler-Desktop-Version\Eng Maintenance Scheduler\Eng Maintenance Scheduler\bin\Debug\net8.0-windows\Microsoft.Data.SqlClient.Internal.Logging.dll
+D:\Github\Engineering-Maintenance-Scheduler-Desktop-Version\Eng Maintenance Scheduler\Eng Maintenance Scheduler\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Abstractions.dll
+D:\Github\Engineering-Maintenance-Scheduler-Desktop-Version\Eng Maintenance Scheduler\Eng Maintenance Scheduler\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Memory.dll
+D:\Github\Engineering-Maintenance-Scheduler-Desktop-Version\Eng Maintenance Scheduler\Eng Maintenance Scheduler\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\Github\Engineering-Maintenance-Scheduler-Desktop-Version\Eng Maintenance Scheduler\Eng Maintenance Scheduler\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+D:\Github\Engineering-Maintenance-Scheduler-Desktop-Version\Eng Maintenance Scheduler\Eng Maintenance Scheduler\bin\Debug\net8.0-windows\Microsoft.Extensions.Options.dll
+D:\Github\Engineering-Maintenance-Scheduler-Desktop-Version\Eng Maintenance Scheduler\Eng Maintenance Scheduler\bin\Debug\net8.0-windows\Microsoft.Extensions.Primitives.dll
+D:\Github\Engineering-Maintenance-Scheduler-Desktop-Version\Eng Maintenance Scheduler\Eng Maintenance Scheduler\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Abstractions.dll
+D:\Github\Engineering-Maintenance-Scheduler-Desktop-Version\Eng Maintenance Scheduler\Eng Maintenance Scheduler\bin\Debug\net8.0-windows\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\Github\Engineering-Maintenance-Scheduler-Desktop-Version\Eng Maintenance Scheduler\Eng Maintenance Scheduler\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Logging.dll
+D:\Github\Engineering-Maintenance-Scheduler-Desktop-Version\Eng Maintenance Scheduler\Eng Maintenance Scheduler\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.dll
+D:\Github\Engineering-Maintenance-Scheduler-Desktop-Version\Eng Maintenance Scheduler\Eng Maintenance Scheduler\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\Github\Engineering-Maintenance-Scheduler-Desktop-Version\Eng Maintenance Scheduler\Eng Maintenance Scheduler\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Tokens.dll
+D:\Github\Engineering-Maintenance-Scheduler-Desktop-Version\Eng Maintenance Scheduler\Eng Maintenance Scheduler\bin\Debug\net8.0-windows\Microsoft.SqlServer.Server.dll
+D:\Github\Engineering-Maintenance-Scheduler-Desktop-Version\Eng Maintenance Scheduler\Eng Maintenance Scheduler\bin\Debug\net8.0-windows\System.Configuration.ConfigurationManager.dll
+D:\Github\Engineering-Maintenance-Scheduler-Desktop-Version\Eng Maintenance Scheduler\Eng Maintenance Scheduler\bin\Debug\net8.0-windows\System.Diagnostics.EventLog.dll
+D:\Github\Engineering-Maintenance-Scheduler-Desktop-Version\Eng Maintenance Scheduler\Eng Maintenance Scheduler\bin\Debug\net8.0-windows\System.IdentityModel.Tokens.Jwt.dll
+D:\Github\Engineering-Maintenance-Scheduler-Desktop-Version\Eng Maintenance Scheduler\Eng Maintenance Scheduler\bin\Debug\net8.0-windows\System.Security.Cryptography.Pkcs.dll
+D:\Github\Engineering-Maintenance-Scheduler-Desktop-Version\Eng Maintenance Scheduler\Eng Maintenance Scheduler\bin\Debug\net8.0-windows\cs\Microsoft.Data.SqlClient.resources.dll
+D:\Github\Engineering-Maintenance-Scheduler-Desktop-Version\Eng Maintenance Scheduler\Eng Maintenance Scheduler\bin\Debug\net8.0-windows\de\Microsoft.Data.SqlClient.resources.dll
+D:\Github\Engineering-Maintenance-Scheduler-Desktop-Version\Eng Maintenance Scheduler\Eng Maintenance Scheduler\bin\Debug\net8.0-windows\es\Microsoft.Data.SqlClient.resources.dll
+D:\Github\Engineering-Maintenance-Scheduler-Desktop-Version\Eng Maintenance Scheduler\Eng Maintenance Scheduler\bin\Debug\net8.0-windows\fr\Microsoft.Data.SqlClient.resources.dll
+D:\Github\Engineering-Maintenance-Scheduler-Desktop-Version\Eng Maintenance Scheduler\Eng Maintenance Scheduler\bin\Debug\net8.0-windows\it\Microsoft.Data.SqlClient.resources.dll
+D:\Github\Engineering-Maintenance-Scheduler-Desktop-Version\Eng Maintenance Scheduler\Eng Maintenance Scheduler\bin\Debug\net8.0-windows\ja\Microsoft.Data.SqlClient.resources.dll
+D:\Github\Engineering-Maintenance-Scheduler-Desktop-Version\Eng Maintenance Scheduler\Eng Maintenance Scheduler\bin\Debug\net8.0-windows\ko\Microsoft.Data.SqlClient.resources.dll
+D:\Github\Engineering-Maintenance-Scheduler-Desktop-Version\Eng Maintenance Scheduler\Eng Maintenance Scheduler\bin\Debug\net8.0-windows\pl\Microsoft.Data.SqlClient.resources.dll
+D:\Github\Engineering-Maintenance-Scheduler-Desktop-Version\Eng Maintenance Scheduler\Eng Maintenance Scheduler\bin\Debug\net8.0-windows\pt-BR\Microsoft.Data.SqlClient.resources.dll
+D:\Github\Engineering-Maintenance-Scheduler-Desktop-Version\Eng Maintenance Scheduler\Eng Maintenance Scheduler\bin\Debug\net8.0-windows\ru\Microsoft.Data.SqlClient.resources.dll
+D:\Github\Engineering-Maintenance-Scheduler-Desktop-Version\Eng Maintenance Scheduler\Eng Maintenance Scheduler\bin\Debug\net8.0-windows\tr\Microsoft.Data.SqlClient.resources.dll
+D:\Github\Engineering-Maintenance-Scheduler-Desktop-Version\Eng Maintenance Scheduler\Eng Maintenance Scheduler\bin\Debug\net8.0-windows\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+D:\Github\Engineering-Maintenance-Scheduler-Desktop-Version\Eng Maintenance Scheduler\Eng Maintenance Scheduler\bin\Debug\net8.0-windows\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+D:\Github\Engineering-Maintenance-Scheduler-Desktop-Version\Eng Maintenance Scheduler\Eng Maintenance Scheduler\bin\Debug\net8.0-windows\runtimes\unix\lib\net8.0\Microsoft.Data.SqlClient.dll
+D:\Github\Engineering-Maintenance-Scheduler-Desktop-Version\Eng Maintenance Scheduler\Eng Maintenance Scheduler\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\Microsoft.Data.SqlClient.dll
+D:\Github\Engineering-Maintenance-Scheduler-Desktop-Version\Eng Maintenance Scheduler\Eng Maintenance Scheduler\bin\Debug\net8.0-windows\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Github\Engineering-Maintenance-Scheduler-Desktop-Version\Eng Maintenance Scheduler\Eng Maintenance Scheduler\bin\Debug\net8.0-windows\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Github\Engineering-Maintenance-Scheduler-Desktop-Version\Eng Maintenance Scheduler\Eng Maintenance Scheduler\bin\Debug\net8.0-windows\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Github\Engineering-Maintenance-Scheduler-Desktop-Version\Eng Maintenance Scheduler\Eng Maintenance Scheduler\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Diagnostics.EventLog.dll
+D:\Github\Engineering-Maintenance-Scheduler-Desktop-Version\Eng Maintenance Scheduler\Eng Maintenance Scheduler\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Security.Cryptography.Pkcs.dll
+D:\Github\Engineering-Maintenance-Scheduler-Desktop-Version\Eng Maintenance Scheduler\Eng Maintenance Scheduler\obj\Debug\net8.0-windows\Eng Maintenance Scheduler.vbproj.AssemblyReference.cache
+D:\Github\Engineering-Maintenance-Scheduler-Desktop-Version\Eng Maintenance Scheduler\Eng Maintenance Scheduler\obj\Debug\net8.0-windows\Eng_Maintenance_Scheduler.frmAddClass_Classification.resources
+D:\Github\Engineering-Maintenance-Scheduler-Desktop-Version\Eng Maintenance Scheduler\Eng Maintenance Scheduler\obj\Debug\net8.0-windows\Eng_Maintenance_Scheduler.frmAddSchedule.resources
+D:\Github\Engineering-Maintenance-Scheduler-Desktop-Version\Eng Maintenance Scheduler\Eng Maintenance Scheduler\obj\Debug\net8.0-windows\Eng_Maintenance_Scheduler.frmAddUser.resources
+D:\Github\Engineering-Maintenance-Scheduler-Desktop-Version\Eng Maintenance Scheduler\Eng Maintenance Scheduler\obj\Debug\net8.0-windows\Eng_Maintenance_Scheduler.frmAsset.resources
+D:\Github\Engineering-Maintenance-Scheduler-Desktop-Version\Eng Maintenance Scheduler\Eng Maintenance Scheduler\obj\Debug\net8.0-windows\Eng_Maintenance_Scheduler.frmClassMaintenance.resources
+D:\Github\Engineering-Maintenance-Scheduler-Desktop-Version\Eng Maintenance Scheduler\Eng Maintenance Scheduler\obj\Debug\net8.0-windows\Eng_Maintenance_Scheduler.frmDashboard.resources
+D:\Github\Engineering-Maintenance-Scheduler-Desktop-Version\Eng Maintenance Scheduler\Eng Maintenance Scheduler\obj\Debug\net8.0-windows\Eng_Maintenance_Scheduler.frmEditClass_Classification.resources
+D:\Github\Engineering-Maintenance-Scheduler-Desktop-Version\Eng Maintenance Scheduler\Eng Maintenance Scheduler\obj\Debug\net8.0-windows\Eng_Maintenance_Scheduler.frmEditUser.resources
+D:\Github\Engineering-Maintenance-Scheduler-Desktop-Version\Eng Maintenance Scheduler\Eng Maintenance Scheduler\obj\Debug\net8.0-windows\Eng_Maintenance_Scheduler.frmHistory.resources
+D:\Github\Engineering-Maintenance-Scheduler-Desktop-Version\Eng Maintenance Scheduler\Eng Maintenance Scheduler\obj\Debug\net8.0-windows\Eng_Maintenance_Scheduler.frmLogin.resources
+D:\Github\Engineering-Maintenance-Scheduler-Desktop-Version\Eng Maintenance Scheduler\Eng Maintenance Scheduler\obj\Debug\net8.0-windows\Eng_Maintenance_Scheduler.frmMain.resources
+D:\Github\Engineering-Maintenance-Scheduler-Desktop-Version\Eng Maintenance Scheduler\Eng Maintenance Scheduler\obj\Debug\net8.0-windows\Eng_Maintenance_Scheduler.frmSchedule.resources
+D:\Github\Engineering-Maintenance-Scheduler-Desktop-Version\Eng Maintenance Scheduler\Eng Maintenance Scheduler\obj\Debug\net8.0-windows\Eng_Maintenance_Scheduler.frmScheduleDetails.resources
+D:\Github\Engineering-Maintenance-Scheduler-Desktop-Version\Eng Maintenance Scheduler\Eng Maintenance Scheduler\obj\Debug\net8.0-windows\Eng_Maintenance_Scheduler.frmUserMaintenance.resources
+D:\Github\Engineering-Maintenance-Scheduler-Desktop-Version\Eng Maintenance Scheduler\Eng Maintenance Scheduler\obj\Debug\net8.0-windows\Eng_Maintenance_Scheduler.Resources.resources
+D:\Github\Engineering-Maintenance-Scheduler-Desktop-Version\Eng Maintenance Scheduler\Eng Maintenance Scheduler\obj\Debug\net8.0-windows\Eng_Maintenance_Scheduler.RoundedTextBox.RoundedTextBox.resources
+D:\Github\Engineering-Maintenance-Scheduler-Desktop-Version\Eng Maintenance Scheduler\Eng Maintenance Scheduler\obj\Debug\net8.0-windows\Eng Maintenance Scheduler.vbproj.GenerateResource.cache
+D:\Github\Engineering-Maintenance-Scheduler-Desktop-Version\Eng Maintenance Scheduler\Eng Maintenance Scheduler\obj\Debug\net8.0-windows\Eng Maintenance Scheduler.GeneratedMSBuildEditorConfig.editorconfig
+D:\Github\Engineering-Maintenance-Scheduler-Desktop-Version\Eng Maintenance Scheduler\Eng Maintenance Scheduler\obj\Debug\net8.0-windows\Eng Maintenance Scheduler.AssemblyInfoInputs.cache
+D:\Github\Engineering-Maintenance-Scheduler-Desktop-Version\Eng Maintenance Scheduler\Eng Maintenance Scheduler\obj\Debug\net8.0-windows\Eng Maintenance Scheduler.AssemblyInfo.vb
+D:\Github\Engineering-Maintenance-Scheduler-Desktop-Version\Eng Maintenance Scheduler\Eng Maintenance Scheduler\obj\Debug\net8.0-windows\Eng Maintenance Scheduler.vbproj.CoreCompileInputs.cache
+D:\Github\Engineering-Maintenance-Scheduler-Desktop-Version\Eng Maintenance Scheduler\Eng Maintenance Scheduler\obj\Debug\net8.0-windows\Eng Main.278DCB4E.Up2Date
+D:\Github\Engineering-Maintenance-Scheduler-Desktop-Version\Eng Maintenance Scheduler\Eng Maintenance Scheduler\obj\Debug\net8.0-windows\Eng Maintenance Scheduler.dll
+D:\Github\Engineering-Maintenance-Scheduler-Desktop-Version\Eng Maintenance Scheduler\Eng Maintenance Scheduler\obj\Debug\net8.0-windows\refint\Eng Maintenance Scheduler.dll
+D:\Github\Engineering-Maintenance-Scheduler-Desktop-Version\Eng Maintenance Scheduler\Eng Maintenance Scheduler\obj\Debug\net8.0-windows\Eng Maintenance Scheduler.pdb
+D:\Github\Engineering-Maintenance-Scheduler-Desktop-Version\Eng Maintenance Scheduler\Eng Maintenance Scheduler\obj\Debug\net8.0-windows\Eng Maintenance Scheduler.genruntimeconfig.cache
+D:\Github\Engineering-Maintenance-Scheduler-Desktop-Version\Eng Maintenance Scheduler\Eng Maintenance Scheduler\obj\Debug\net8.0-windows\ref\Eng Maintenance Scheduler.dll

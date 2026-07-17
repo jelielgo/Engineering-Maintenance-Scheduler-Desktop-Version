@@ -1,0 +1,71 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <_LastSelectedProfileId>D:\Programs Solution\Program Solution\Desktop Program\Eng Maintenance Scheduler\Eng Maintenance Scheduler\Eng Maintenance Scheduler\My Project\PublishProfiles\FolderProfile.pubxml</_LastSelectedProfileId>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Update="frmAddClass_Classification.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="frmAddSchedule.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="frmAddUser.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="frmAsset.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="frmClassMaintenance.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="frmDashboard.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="frmEditClass_Classification.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="frmEditUser.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="frmHistory.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="frmLogin.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="frmMain.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="frmSchedule.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="frmScheduleDetails.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="frmUserMaintenance.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="UI Components\CheckedComboBox.vb">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Update="UI Components\ModernDataGridView.vb">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Update="UI Components\PageUserControl.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="UI Components\RoundedButton.vb">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Update="UI Components\RoundedComboBox.vb">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Update="UI Components\RoundedDatePicker.vb">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Update="UI Components\RoundedTextBox.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+  </ItemGroup>
+</Project>

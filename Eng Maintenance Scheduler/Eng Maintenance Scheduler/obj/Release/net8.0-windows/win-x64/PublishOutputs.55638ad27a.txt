@@ -1,0 +1,2 @@
+D:\Programs Solution\Program Solution\Desktop Program\Eng Maintenance Scheduler\Eng Maintenance Scheduler\Eng Maintenance Scheduler\bin\Release\net8.0-windows\win-x64\publish\Eng Maintenance Scheduler.pdb
+D:\Programs Solution\Program Solution\Desktop Program\Eng Maintenance Scheduler\Eng Maintenance Scheduler\Eng Maintenance Scheduler\bin\Release\net8.0-windows\win-x64\publish\Eng Maintenance Scheduler.exe
