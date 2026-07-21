@@ -3,6 +3,34 @@
   "WorkspaceRootPath": "D:\\Github\\Engineering-Maintenance-Scheduler-Desktop-Version\\Eng Maintenance Scheduler\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{B092101F-409F-4937-8893-4DD87B9C3FAB}|Eng Maintenance Scheduler\\Eng Maintenance Scheduler.vbproj|d:\\github\\engineering-maintenance-scheduler-desktop-version\\eng maintenance scheduler\\eng maintenance scheduler\\frmlogin.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{B092101F-409F-4937-8893-4DD87B9C3FAB}|Eng Maintenance Scheduler\\Eng Maintenance Scheduler.vbproj|solutionrelative:eng maintenance scheduler\\frmlogin.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B092101F-409F-4937-8893-4DD87B9C3FAB}|Eng Maintenance Scheduler\\Eng Maintenance Scheduler.vbproj|d:\\github\\engineering-maintenance-scheduler-desktop-version\\eng maintenance scheduler\\eng maintenance scheduler\\frmeditclass_classification.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{B092101F-409F-4937-8893-4DD87B9C3FAB}|Eng Maintenance Scheduler\\Eng Maintenance Scheduler.vbproj|solutionrelative:eng maintenance scheduler\\frmeditclass_classification.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B092101F-409F-4937-8893-4DD87B9C3FAB}|Eng Maintenance Scheduler\\Eng Maintenance Scheduler.vbproj|d:\\github\\engineering-maintenance-scheduler-desktop-version\\eng maintenance scheduler\\eng maintenance scheduler\\frmmain.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{B092101F-409F-4937-8893-4DD87B9C3FAB}|Eng Maintenance Scheduler\\Eng Maintenance Scheduler.vbproj|solutionrelative:eng maintenance scheduler\\frmmain.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B092101F-409F-4937-8893-4DD87B9C3FAB}|Eng Maintenance Scheduler\\Eng Maintenance Scheduler.vbproj|d:\\github\\engineering-maintenance-scheduler-desktop-version\\eng maintenance scheduler\\eng maintenance scheduler\\frmasset.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{B092101F-409F-4937-8893-4DD87B9C3FAB}|Eng Maintenance Scheduler\\Eng Maintenance Scheduler.vbproj|solutionrelative:eng maintenance scheduler\\frmasset.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B092101F-409F-4937-8893-4DD87B9C3FAB}|Eng Maintenance Scheduler\\Eng Maintenance Scheduler.vbproj|d:\\github\\engineering-maintenance-scheduler-desktop-version\\eng maintenance scheduler\\eng maintenance scheduler\\frmlogin.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{B092101F-409F-4937-8893-4DD87B9C3FAB}|Eng Maintenance Scheduler\\Eng Maintenance Scheduler.vbproj|solutionrelative:eng maintenance scheduler\\frmlogin.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B092101F-409F-4937-8893-4DD87B9C3FAB}|Eng Maintenance Scheduler\\Eng Maintenance Scheduler.vbproj|d:\\github\\engineering-maintenance-scheduler-desktop-version\\eng maintenance scheduler\\eng maintenance scheduler\\module1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{B092101F-409F-4937-8893-4DD87B9C3FAB}|Eng Maintenance Scheduler\\Eng Maintenance Scheduler.vbproj|solutionrelative:eng maintenance scheduler\\module1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B092101F-409F-4937-8893-4DD87B9C3FAB}|Eng Maintenance Scheduler\\Eng Maintenance Scheduler.vbproj|d:\\github\\engineering-maintenance-scheduler-desktop-version\\eng maintenance scheduler\\eng maintenance scheduler\\frmhistory.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{B092101F-409F-4937-8893-4DD87B9C3FAB}|Eng Maintenance Scheduler\\Eng Maintenance Scheduler.vbproj|solutionrelative:eng maintenance scheduler\\frmhistory.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{B092101F-409F-4937-8893-4DD87B9C3FAB}|Eng Maintenance Scheduler\\Eng Maintenance Scheduler.vbproj|d:\\github\\engineering-maintenance-scheduler-desktop-version\\eng maintenance scheduler\\eng maintenance scheduler\\frmscheduledetails.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
       "RelativeMoniker": "D:0:0:{B092101F-409F-4937-8893-4DD87B9C3FAB}|Eng Maintenance Scheduler\\Eng Maintenance Scheduler.vbproj|solutionrelative:eng maintenance scheduler\\frmscheduledetails.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
     },
@@ -13,10 +41,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{B092101F-409F-4937-8893-4DD87B9C3FAB}|Eng Maintenance Scheduler\\Eng Maintenance Scheduler.vbproj|d:\\github\\engineering-maintenance-scheduler-desktop-version\\eng maintenance scheduler\\eng maintenance scheduler\\frmaddschedule.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
       "RelativeMoniker": "D:0:0:{B092101F-409F-4937-8893-4DD87B9C3FAB}|Eng Maintenance Scheduler\\Eng Maintenance Scheduler.vbproj|solutionrelative:eng maintenance scheduler\\frmaddschedule.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{B092101F-409F-4937-8893-4DD87B9C3FAB}|Eng Maintenance Scheduler\\Eng Maintenance Scheduler.vbproj|d:\\github\\engineering-maintenance-scheduler-desktop-version\\eng maintenance scheduler\\eng maintenance scheduler\\frmasset.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
-      "RelativeMoniker": "D:0:0:{B092101F-409F-4937-8893-4DD87B9C3FAB}|Eng Maintenance Scheduler\\Eng Maintenance Scheduler.vbproj|solutionrelative:eng maintenance scheduler\\frmasset.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{B092101F-409F-4937-8893-4DD87B9C3FAB}|Eng Maintenance Scheduler\\Eng Maintenance Scheduler.vbproj|d:\\github\\engineering-maintenance-scheduler-desktop-version\\eng maintenance scheduler\\eng maintenance scheduler\\frmasset.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
@@ -39,16 +63,8 @@
       "RelativeMoniker": "D:0:0:{B092101F-409F-4937-8893-4DD87B9C3FAB}|Eng Maintenance Scheduler\\Eng Maintenance Scheduler.vbproj|solutionrelative:eng maintenance scheduler\\frmscheduledetails.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{B092101F-409F-4937-8893-4DD87B9C3FAB}|Eng Maintenance Scheduler\\Eng Maintenance Scheduler.vbproj|d:\\github\\engineering-maintenance-scheduler-desktop-version\\eng maintenance scheduler\\eng maintenance scheduler\\frmhistory.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
-      "RelativeMoniker": "D:0:0:{B092101F-409F-4937-8893-4DD87B9C3FAB}|Eng Maintenance Scheduler\\Eng Maintenance Scheduler.vbproj|solutionrelative:eng maintenance scheduler\\frmhistory.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{B092101F-409F-4937-8893-4DD87B9C3FAB}|Eng Maintenance Scheduler\\Eng Maintenance Scheduler.vbproj|d:\\github\\engineering-maintenance-scheduler-desktop-version\\eng maintenance scheduler\\eng maintenance scheduler\\frmhistory.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
       "RelativeMoniker": "D:0:0:{B092101F-409F-4937-8893-4DD87B9C3FAB}|Eng Maintenance Scheduler\\Eng Maintenance Scheduler.vbproj|solutionrelative:eng maintenance scheduler\\frmhistory.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{B092101F-409F-4937-8893-4DD87B9C3FAB}|Eng Maintenance Scheduler\\Eng Maintenance Scheduler.vbproj|d:\\github\\engineering-maintenance-scheduler-desktop-version\\eng maintenance scheduler\\eng maintenance scheduler\\frmmain.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
-      "RelativeMoniker": "D:0:0:{B092101F-409F-4937-8893-4DD87B9C3FAB}|Eng Maintenance Scheduler\\Eng Maintenance Scheduler.vbproj|solutionrelative:eng maintenance scheduler\\frmmain.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
     },
     {
       "AbsoluteMoniker": "D:0:0:{B092101F-409F-4937-8893-4DD87B9C3FAB}|Eng Maintenance Scheduler\\Eng Maintenance Scheduler.vbproj|d:\\github\\engineering-maintenance-scheduler-desktop-version\\eng maintenance scheduler\\eng maintenance scheduler\\frmadduser.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
@@ -57,10 +73,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{B092101F-409F-4937-8893-4DD87B9C3FAB}|Eng Maintenance Scheduler\\Eng Maintenance Scheduler.vbproj|d:\\github\\engineering-maintenance-scheduler-desktop-version\\eng maintenance scheduler\\eng maintenance scheduler\\frmedituser.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
       "RelativeMoniker": "D:0:0:{B092101F-409F-4937-8893-4DD87B9C3FAB}|Eng Maintenance Scheduler\\Eng Maintenance Scheduler.vbproj|solutionrelative:eng maintenance scheduler\\frmedituser.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{B092101F-409F-4937-8893-4DD87B9C3FAB}|Eng Maintenance Scheduler\\Eng Maintenance Scheduler.vbproj|d:\\github\\engineering-maintenance-scheduler-desktop-version\\eng maintenance scheduler\\eng maintenance scheduler\\frmeditclass_classification.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
-      "RelativeMoniker": "D:0:0:{B092101F-409F-4937-8893-4DD87B9C3FAB}|Eng Maintenance Scheduler\\Eng Maintenance Scheduler.vbproj|solutionrelative:eng maintenance scheduler\\frmeditclass_classification.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
     },
     {
       "AbsoluteMoniker": "D:0:0:{B092101F-409F-4937-8893-4DD87B9C3FAB}|Eng Maintenance Scheduler\\Eng Maintenance Scheduler.vbproj|d:\\github\\engineering-maintenance-scheduler-desktop-version\\eng maintenance scheduler\\eng maintenance scheduler\\frmmain.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
@@ -87,24 +99,12 @@
       "RelativeMoniker": "D:0:0:{B092101F-409F-4937-8893-4DD87B9C3FAB}|Eng Maintenance Scheduler\\Eng Maintenance Scheduler.vbproj|solutionrelative:eng maintenance scheduler\\frmclassmaintenance.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{B092101F-409F-4937-8893-4DD87B9C3FAB}|Eng Maintenance Scheduler\\Eng Maintenance Scheduler.vbproj|d:\\github\\engineering-maintenance-scheduler-desktop-version\\eng maintenance scheduler\\eng maintenance scheduler\\module1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
-      "RelativeMoniker": "D:0:0:{B092101F-409F-4937-8893-4DD87B9C3FAB}|Eng Maintenance Scheduler\\Eng Maintenance Scheduler.vbproj|solutionrelative:eng maintenance scheduler\\module1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{B092101F-409F-4937-8893-4DD87B9C3FAB}|Eng Maintenance Scheduler\\Eng Maintenance Scheduler.vbproj|d:\\github\\engineering-maintenance-scheduler-desktop-version\\eng maintenance scheduler\\eng maintenance scheduler\\frmeditclass_classification.designer.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
       "RelativeMoniker": "D:0:0:{B092101F-409F-4937-8893-4DD87B9C3FAB}|Eng Maintenance Scheduler\\Eng Maintenance Scheduler.vbproj|solutionrelative:eng maintenance scheduler\\frmeditclass_classification.designer.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{B092101F-409F-4937-8893-4DD87B9C3FAB}|Eng Maintenance Scheduler\\Eng Maintenance Scheduler.vbproj|d:\\github\\engineering-maintenance-scheduler-desktop-version\\eng maintenance scheduler\\eng maintenance scheduler\\frmlogin.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
-      "RelativeMoniker": "D:0:0:{B092101F-409F-4937-8893-4DD87B9C3FAB}|Eng Maintenance Scheduler\\Eng Maintenance Scheduler.vbproj|solutionrelative:eng maintenance scheduler\\frmlogin.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{B092101F-409F-4937-8893-4DD87B9C3FAB}|Eng Maintenance Scheduler\\Eng Maintenance Scheduler.vbproj|d:\\github\\engineering-maintenance-scheduler-desktop-version\\eng maintenance scheduler\\eng maintenance scheduler\\eng maintenance scheduler.vbproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
       "RelativeMoniker": "D:0:0:{B092101F-409F-4937-8893-4DD87B9C3FAB}|Eng Maintenance Scheduler\\Eng Maintenance Scheduler.vbproj|solutionrelative:eng maintenance scheduler\\eng maintenance scheduler.vbproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{B092101F-409F-4937-8893-4DD87B9C3FAB}|Eng Maintenance Scheduler\\Eng Maintenance Scheduler.vbproj|d:\\github\\engineering-maintenance-scheduler-desktop-version\\eng maintenance scheduler\\eng maintenance scheduler\\frmlogin.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
-      "RelativeMoniker": "D:0:0:{B092101F-409F-4937-8893-4DD87B9C3FAB}|Eng Maintenance Scheduler\\Eng Maintenance Scheduler.vbproj|solutionrelative:eng maintenance scheduler\\frmlogin.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{B092101F-409F-4937-8893-4DD87B9C3FAB}|Eng Maintenance Scheduler\\Eng Maintenance Scheduler.vbproj|d:\\github\\engineering-maintenance-scheduler-desktop-version\\eng maintenance scheduler\\eng maintenance scheduler\\frmedituser.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
@@ -174,11 +174,11 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 5,
+          "SelectedChildIndex": 17,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 23,
+              "DocumentIndex": 4,
               "Title": "frmLogin.vb [Design]",
               "DocumentMoniker": "D:\\Github\\Engineering-Maintenance-Scheduler-Desktop-Version\\Eng Maintenance Scheduler\\Eng Maintenance Scheduler\\frmLogin.vb",
               "RelativeDocumentMoniker": "Eng Maintenance Scheduler\\frmLogin.vb",
@@ -191,20 +191,21 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 21,
+              "DocumentIndex": 5,
               "Title": "Module1.vb",
               "DocumentMoniker": "D:\\Github\\Engineering-Maintenance-Scheduler-Desktop-Version\\Eng Maintenance Scheduler\\Eng Maintenance Scheduler\\Module1.vb",
               "RelativeDocumentMoniker": "Eng Maintenance Scheduler\\Module1.vb",
               "ToolTip": "D:\\Github\\Engineering-Maintenance-Scheduler-Desktop-Version\\Eng Maintenance Scheduler\\Eng Maintenance Scheduler\\Module1.vb",
               "RelativeToolTip": "Eng Maintenance Scheduler\\Module1.vb",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAlAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
               "WhenOpened": "2026-06-05T05:03:47.929Z",
-              "IsPinned": true
+              "IsPinned": true,
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 15,
+              "DocumentIndex": 18,
               "Title": "frmMain.vb",
               "DocumentMoniker": "D:\\Github\\Engineering-Maintenance-Scheduler-Desktop-Version\\Eng Maintenance Scheduler\\Eng Maintenance Scheduler\\frmMain.vb",
               "RelativeDocumentMoniker": "Eng Maintenance Scheduler\\frmMain.vb",
@@ -213,11 +214,12 @@
               "ViewState": "AgIAAAAAAAAAAAAAAAAvwCQAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
               "WhenOpened": "2026-06-06T01:52:19.94Z",
-              "IsPinned": true
+              "IsPinned": true,
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 2,
               "Title": "frmMain.vb [Design]",
               "DocumentMoniker": "D:\\Github\\Engineering-Maintenance-Scheduler-Desktop-Version\\Eng Maintenance Scheduler\\Eng Maintenance Scheduler\\frmMain.vb",
               "RelativeDocumentMoniker": "Eng Maintenance Scheduler\\frmMain.vb",
@@ -230,7 +232,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 11,
               "Title": "frmDashboard.vb",
               "DocumentMoniker": "D:\\Github\\Engineering-Maintenance-Scheduler-Desktop-Version\\Eng Maintenance Scheduler\\Eng Maintenance Scheduler\\frmDashboard.vb",
               "RelativeDocumentMoniker": "Eng Maintenance Scheduler\\frmDashboard.vb",
@@ -244,13 +246,13 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 7,
               "Title": "frmScheduleDetails.vb",
               "DocumentMoniker": "D:\\Github\\Engineering-Maintenance-Scheduler-Desktop-Version\\Eng Maintenance Scheduler\\Eng Maintenance Scheduler\\frmScheduleDetails.vb",
               "RelativeDocumentMoniker": "Eng Maintenance Scheduler\\frmScheduleDetails.vb",
               "ToolTip": "D:\\Github\\Engineering-Maintenance-Scheduler-Desktop-Version\\Eng Maintenance Scheduler\\Eng Maintenance Scheduler\\frmScheduleDetails.vb",
               "RelativeToolTip": "Eng Maintenance Scheduler\\frmScheduleDetails.vb",
-              "ViewState": "AgIAAEgAAAAAAAAAAAAcwGMAAABsAAAAAAAAAA==",
+              "ViewState": "AgIAAEgAAAAAAAAAAAAcwFAAAAAhAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
               "WhenOpened": "2026-06-13T01:01:29.181Z",
               "IsPinned": true,
@@ -258,7 +260,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 14,
               "Title": "frmScheduleDetails.vb [Design]",
               "DocumentMoniker": "D:\\Github\\Engineering-Maintenance-Scheduler-Desktop-Version\\Eng Maintenance Scheduler\\Eng Maintenance Scheduler\\frmScheduleDetails.vb",
               "RelativeDocumentMoniker": "Eng Maintenance Scheduler\\frmScheduleDetails.vb",
@@ -271,7 +273,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 19,
+              "DocumentIndex": 22,
               "Title": "frmAddUser.vb",
               "DocumentMoniker": "D:\\Github\\Engineering-Maintenance-Scheduler-Desktop-Version\\Eng Maintenance Scheduler\\Eng Maintenance Scheduler\\frmAddUser.vb",
               "RelativeDocumentMoniker": "Eng Maintenance Scheduler\\frmAddUser.vb",
@@ -290,7 +292,7 @@
               "RelativeDocumentMoniker": "Eng Maintenance Scheduler\\frmAsset.vb",
               "ToolTip": "D:\\Github\\Engineering-Maintenance-Scheduler-Desktop-Version\\Eng Maintenance Scheduler\\Eng Maintenance Scheduler\\frmAsset.vb",
               "RelativeToolTip": "Eng Maintenance Scheduler\\frmAsset.vb",
-              "ViewState": "AgIAAAMBAAAAAAAAAAAYwBcBAAAfAAAAAAAAAA==",
+              "ViewState": "AgIAAF8AAAAAAAAAAAAhwIUAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
               "WhenOpened": "2026-06-18T08:32:38.34Z",
               "IsPinned": true,
@@ -298,7 +300,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 14,
+              "DocumentIndex": 1,
               "Title": "frmEditClass_Classification.vb [Design]",
               "DocumentMoniker": "D:\\Github\\Engineering-Maintenance-Scheduler-Desktop-Version\\Eng Maintenance Scheduler\\Eng Maintenance Scheduler\\frmEditClass_Classification.vb",
               "RelativeDocumentMoniker": "Eng Maintenance Scheduler\\frmEditClass_Classification.vb",
@@ -311,7 +313,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 13,
               "Title": "frmAddClass_Classification.vb [Design]",
               "DocumentMoniker": "D:\\Github\\Engineering-Maintenance-Scheduler-Desktop-Version\\Eng Maintenance Scheduler\\Eng Maintenance Scheduler\\frmAddClass_Classification.vb",
               "RelativeDocumentMoniker": "Eng Maintenance Scheduler\\frmAddClass_Classification.vb",
@@ -324,7 +326,93 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 12,
+              "Title": "frmDashboard.vb [Design]",
+              "DocumentMoniker": "D:\\Github\\Engineering-Maintenance-Scheduler-Desktop-Version\\Eng Maintenance Scheduler\\Eng Maintenance Scheduler\\frmDashboard.vb",
+              "RelativeDocumentMoniker": "Eng Maintenance Scheduler\\frmDashboard.vb",
+              "ToolTip": "D:\\Github\\Engineering-Maintenance-Scheduler-Desktop-Version\\Eng Maintenance Scheduler\\Eng Maintenance Scheduler\\frmDashboard.vb [Design]",
+              "RelativeToolTip": "Eng Maintenance Scheduler\\frmDashboard.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-06-09T06:47:40.895Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "frmHistory.vb [Design]",
+              "DocumentMoniker": "D:\\Github\\Engineering-Maintenance-Scheduler-Desktop-Version\\Eng Maintenance Scheduler\\Eng Maintenance Scheduler\\frmHistory.vb",
+              "RelativeDocumentMoniker": "Eng Maintenance Scheduler\\frmHistory.vb",
+              "ToolTip": "D:\\Github\\Engineering-Maintenance-Scheduler-Desktop-Version\\Eng Maintenance Scheduler\\Eng Maintenance Scheduler\\frmHistory.vb [Design]",
+              "RelativeToolTip": "Eng Maintenance Scheduler\\frmHistory.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-07-01T09:07:41.961Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "frmHistory.vb",
+              "DocumentMoniker": "D:\\Github\\Engineering-Maintenance-Scheduler-Desktop-Version\\Eng Maintenance Scheduler\\Eng Maintenance Scheduler\\frmHistory.vb",
+              "RelativeDocumentMoniker": "Eng Maintenance Scheduler\\frmHistory.vb",
+              "ToolTip": "D:\\Github\\Engineering-Maintenance-Scheduler-Desktop-Version\\Eng Maintenance Scheduler\\Eng Maintenance Scheduler\\frmHistory.vb",
+              "RelativeToolTip": "Eng Maintenance Scheduler\\frmHistory.vb",
+              "ViewState": "AgIAAAcAAAAAAAAAAAA4wDgAAABsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-06-16T06:51:27.774Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "frmAddSchedule.vb [Design]",
+              "DocumentMoniker": "D:\\Github\\Engineering-Maintenance-Scheduler-Desktop-Version\\Eng Maintenance Scheduler\\Eng Maintenance Scheduler\\frmAddSchedule.vb",
+              "RelativeDocumentMoniker": "Eng Maintenance Scheduler\\frmAddSchedule.vb",
+              "ToolTip": "D:\\Github\\Engineering-Maintenance-Scheduler-Desktop-Version\\Eng Maintenance Scheduler\\Eng Maintenance Scheduler\\frmAddSchedule.vb [Design]",
+              "RelativeToolTip": "Eng Maintenance Scheduler\\frmAddSchedule.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-06-19T06:56:22.4Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "frmAsset.vb [Design]",
+              "DocumentMoniker": "D:\\Github\\Engineering-Maintenance-Scheduler-Desktop-Version\\Eng Maintenance Scheduler\\Eng Maintenance Scheduler\\frmAsset.vb",
+              "RelativeDocumentMoniker": "Eng Maintenance Scheduler\\frmAsset.vb",
+              "ToolTip": "D:\\Github\\Engineering-Maintenance-Scheduler-Desktop-Version\\Eng Maintenance Scheduler\\Eng Maintenance Scheduler\\frmAsset.vb [Design]",
+              "RelativeToolTip": "Eng Maintenance Scheduler\\frmAsset.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-06-25T05:26:03.373Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "frmEditUser.vb [Design]",
+              "DocumentMoniker": "D:\\Github\\Engineering-Maintenance-Scheduler-Desktop-Version\\Eng Maintenance Scheduler\\Eng Maintenance Scheduler\\frmEditUser.vb",
+              "RelativeDocumentMoniker": "Eng Maintenance Scheduler\\frmEditUser.vb",
+              "ToolTip": "D:\\Github\\Engineering-Maintenance-Scheduler-Desktop-Version\\Eng Maintenance Scheduler\\Eng Maintenance Scheduler\\frmEditUser.vb [Design]",
+              "RelativeToolTip": "Eng Maintenance Scheduler\\frmEditUser.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-06-18T01:57:39.314Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "frmLogin.vb",
+              "DocumentMoniker": "D:\\Github\\Engineering-Maintenance-Scheduler-Desktop-Version\\Eng Maintenance Scheduler\\Eng Maintenance Scheduler\\frmLogin.vb",
+              "RelativeDocumentMoniker": "Eng Maintenance Scheduler\\frmLogin.vb",
+              "ToolTip": "D:\\Github\\Engineering-Maintenance-Scheduler-Desktop-Version\\Eng Maintenance Scheduler\\Eng Maintenance Scheduler\\frmLogin.vb",
+              "RelativeToolTip": "Eng Maintenance Scheduler\\frmLogin.vb",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAowAUAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-06-05T05:04:48.444Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
               "Title": "frmAddSchedule.vb",
               "DocumentMoniker": "D:\\Github\\Engineering-Maintenance-Scheduler-Desktop-Version\\Eng Maintenance Scheduler\\Eng Maintenance Scheduler\\frmAddSchedule.vb",
               "RelativeDocumentMoniker": "Eng Maintenance Scheduler\\frmAddSchedule.vb",
@@ -337,79 +425,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "frmDashboard.vb [Design]",
-              "DocumentMoniker": "D:\\Github\\Engineering-Maintenance-Scheduler-Desktop-Version\\Eng Maintenance Scheduler\\Eng Maintenance Scheduler\\frmDashboard.vb",
-              "RelativeDocumentMoniker": "Eng Maintenance Scheduler\\frmDashboard.vb",
-              "ToolTip": "D:\\Github\\Engineering-Maintenance-Scheduler-Desktop-Version\\Eng Maintenance Scheduler\\Eng Maintenance Scheduler\\frmDashboard.vb [Design]",
-              "RelativeToolTip": "Eng Maintenance Scheduler\\frmDashboard.vb [Design]",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
-              "WhenOpened": "2026-06-09T06:47:40.895Z",
-              "EditorCaption": " [Design]"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 10,
-              "Title": "frmHistory.vb [Design]",
-              "DocumentMoniker": "D:\\Github\\Engineering-Maintenance-Scheduler-Desktop-Version\\Eng Maintenance Scheduler\\Eng Maintenance Scheduler\\frmHistory.vb",
-              "RelativeDocumentMoniker": "Eng Maintenance Scheduler\\frmHistory.vb",
-              "ToolTip": "D:\\Github\\Engineering-Maintenance-Scheduler-Desktop-Version\\Eng Maintenance Scheduler\\Eng Maintenance Scheduler\\frmHistory.vb [Design]",
-              "RelativeToolTip": "Eng Maintenance Scheduler\\frmHistory.vb [Design]",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
-              "WhenOpened": "2026-07-01T09:07:41.961Z",
-              "EditorCaption": " [Design]"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 9,
-              "Title": "frmHistory.vb",
-              "DocumentMoniker": "D:\\Github\\Engineering-Maintenance-Scheduler-Desktop-Version\\Eng Maintenance Scheduler\\Eng Maintenance Scheduler\\frmHistory.vb",
-              "RelativeDocumentMoniker": "Eng Maintenance Scheduler\\frmHistory.vb",
-              "ToolTip": "D:\\Github\\Engineering-Maintenance-Scheduler-Desktop-Version\\Eng Maintenance Scheduler\\Eng Maintenance Scheduler\\frmHistory.vb",
-              "RelativeToolTip": "Eng Maintenance Scheduler\\frmHistory.vb",
-              "ViewState": "AgIAAA8AAAAAAAAAAAAowCMAAAArAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
-              "WhenOpened": "2026-06-16T06:51:27.774Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "frmAddSchedule.vb [Design]",
-              "DocumentMoniker": "D:\\Github\\Engineering-Maintenance-Scheduler-Desktop-Version\\Eng Maintenance Scheduler\\Eng Maintenance Scheduler\\frmAddSchedule.vb",
-              "RelativeDocumentMoniker": "Eng Maintenance Scheduler\\frmAddSchedule.vb",
-              "ToolTip": "D:\\Github\\Engineering-Maintenance-Scheduler-Desktop-Version\\Eng Maintenance Scheduler\\Eng Maintenance Scheduler\\frmAddSchedule.vb [Design]",
-              "RelativeToolTip": "Eng Maintenance Scheduler\\frmAddSchedule.vb [Design]",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
-              "WhenOpened": "2026-06-19T06:56:22.4Z",
-              "EditorCaption": " [Design]"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "frmAsset.vb [Design]",
-              "DocumentMoniker": "D:\\Github\\Engineering-Maintenance-Scheduler-Desktop-Version\\Eng Maintenance Scheduler\\Eng Maintenance Scheduler\\frmAsset.vb",
-              "RelativeDocumentMoniker": "Eng Maintenance Scheduler\\frmAsset.vb",
-              "ToolTip": "D:\\Github\\Engineering-Maintenance-Scheduler-Desktop-Version\\Eng Maintenance Scheduler\\Eng Maintenance Scheduler\\frmAsset.vb [Design]",
-              "RelativeToolTip": "Eng Maintenance Scheduler\\frmAsset.vb [Design]",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
-              "WhenOpened": "2026-06-25T05:26:03.373Z",
-              "EditorCaption": " [Design]"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 13,
-              "Title": "frmEditUser.vb [Design]",
-              "DocumentMoniker": "D:\\Github\\Engineering-Maintenance-Scheduler-Desktop-Version\\Eng Maintenance Scheduler\\Eng Maintenance Scheduler\\frmEditUser.vb",
-              "RelativeDocumentMoniker": "Eng Maintenance Scheduler\\frmEditUser.vb",
-              "ToolTip": "D:\\Github\\Engineering-Maintenance-Scheduler-Desktop-Version\\Eng Maintenance Scheduler\\Eng Maintenance Scheduler\\frmEditUser.vb [Design]",
-              "RelativeToolTip": "Eng Maintenance Scheduler\\frmEditUser.vb [Design]",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
-              "WhenOpened": "2026-06-18T01:57:39.314Z",
-              "EditorCaption": " [Design]"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 17,
+              "DocumentIndex": 20,
               "Title": "frmEditClass_Classification.vb",
               "DocumentMoniker": "D:\\Github\\Engineering-Maintenance-Scheduler-Desktop-Version\\Eng Maintenance Scheduler\\Eng Maintenance Scheduler\\frmEditClass_Classification.vb",
               "RelativeDocumentMoniker": "Eng Maintenance Scheduler\\frmEditClass_Classification.vb",
@@ -421,7 +437,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 12,
+              "DocumentIndex": 16,
               "Title": "frmAddUser.vb [Design]",
               "DocumentMoniker": "D:\\Github\\Engineering-Maintenance-Scheduler-Desktop-Version\\Eng Maintenance Scheduler\\Eng Maintenance Scheduler\\frmAddUser.vb",
               "RelativeDocumentMoniker": "Eng Maintenance Scheduler\\frmAddUser.vb",
@@ -433,7 +449,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 16,
+              "DocumentIndex": 19,
               "Title": "frmClassMaintenance.vb [Design]",
               "DocumentMoniker": "D:\\Github\\Engineering-Maintenance-Scheduler-Desktop-Version\\Eng Maintenance Scheduler\\Eng Maintenance Scheduler\\frmClassMaintenance.vb",
               "RelativeDocumentMoniker": "Eng Maintenance Scheduler\\frmClassMaintenance.vb",
@@ -445,7 +461,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 18,
+              "DocumentIndex": 21,
               "Title": "frmAddClass_Classification.vb",
               "DocumentMoniker": "D:\\Github\\Engineering-Maintenance-Scheduler-Desktop-Version\\Eng Maintenance Scheduler\\Eng Maintenance Scheduler\\frmAddClass_Classification.vb",
               "RelativeDocumentMoniker": "Eng Maintenance Scheduler\\frmAddClass_Classification.vb",
@@ -457,19 +473,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 25,
-              "Title": "frmLogin.vb",
-              "DocumentMoniker": "D:\\Github\\Engineering-Maintenance-Scheduler-Desktop-Version\\Eng Maintenance Scheduler\\Eng Maintenance Scheduler\\frmLogin.vb",
-              "RelativeDocumentMoniker": "Eng Maintenance Scheduler\\frmLogin.vb",
-              "ToolTip": "D:\\Github\\Engineering-Maintenance-Scheduler-Desktop-Version\\Eng Maintenance Scheduler\\Eng Maintenance Scheduler\\frmLogin.vb",
-              "RelativeToolTip": "Eng Maintenance Scheduler\\frmLogin.vb",
-              "ViewState": "AgIAAEUAAAAAAAAAAAAowFAAAAAdAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
-              "WhenOpened": "2026-06-05T05:04:48.444Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 20,
+              "DocumentIndex": 23,
               "Title": "frmClassMaintenance.vb",
               "DocumentMoniker": "D:\\Github\\Engineering-Maintenance-Scheduler-Desktop-Version\\Eng Maintenance Scheduler\\Eng Maintenance Scheduler\\frmClassMaintenance.vb",
               "RelativeDocumentMoniker": "Eng Maintenance Scheduler\\frmClassMaintenance.vb",
@@ -481,7 +485,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 22,
+              "DocumentIndex": 24,
               "Title": "frmEditClass_Classification.Designer.vb",
               "DocumentMoniker": "D:\\Github\\Engineering-Maintenance-Scheduler-Desktop-Version\\Eng Maintenance Scheduler\\Eng Maintenance Scheduler\\frmEditClass_Classification.Designer.vb",
               "RelativeDocumentMoniker": "Eng Maintenance Scheduler\\frmEditClass_Classification.Designer.vb",
@@ -489,7 +493,8 @@
               "RelativeToolTip": "Eng Maintenance Scheduler\\frmEditClass_Classification.Designer.vb",
               "ViewState": "AgIAADkAAAAAAAAAAAAowBIAAAAQAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
-              "WhenOpened": "2026-07-07T04:35:53.846Z"
+              "WhenOpened": "2026-07-07T04:35:53.846Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
@@ -505,7 +510,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 24,
+              "DocumentIndex": 25,
               "Title": "Eng Maintenance Scheduler",
               "DocumentMoniker": "D:\\Github\\Engineering-Maintenance-Scheduler-Desktop-Version\\Eng Maintenance Scheduler\\Eng Maintenance Scheduler\\Eng Maintenance Scheduler.vbproj",
               "RelativeDocumentMoniker": "Eng Maintenance Scheduler\\Eng Maintenance Scheduler.vbproj",
@@ -677,7 +682,8 @@
               "RelativeToolTip": "Eng Maintenance Scheduler\\frmLogin.Designer.vb",
               "ViewState": "AgIAADoAAAAAAAAAAAAewJIAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
-              "WhenOpened": "2026-06-08T00:25:37.603Z"
+              "WhenOpened": "2026-06-08T00:25:37.603Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",

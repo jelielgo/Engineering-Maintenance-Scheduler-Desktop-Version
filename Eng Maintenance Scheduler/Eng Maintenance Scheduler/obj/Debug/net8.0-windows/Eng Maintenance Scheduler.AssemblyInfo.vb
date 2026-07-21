@@ -16,7 +16,7 @@ Imports System.Reflection
 <Assembly: System.Reflection.AssemblyCompanyAttribute("Eng Maintenance Scheduler"),  _
  Assembly: System.Reflection.AssemblyConfigurationAttribute("Debug"),  _
  Assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0"),  _
- Assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0"),  _
+ Assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+59936001b350a67506c2ed1e53c39fbaf314c9fd"),  _
  Assembly: System.Reflection.AssemblyProductAttribute("Eng Maintenance Scheduler"),  _
  Assembly: System.Reflection.AssemblyTitleAttribute("Eng Maintenance Scheduler"),  _
  Assembly: System.Reflection.AssemblyVersionAttribute("1.0.0"),  _

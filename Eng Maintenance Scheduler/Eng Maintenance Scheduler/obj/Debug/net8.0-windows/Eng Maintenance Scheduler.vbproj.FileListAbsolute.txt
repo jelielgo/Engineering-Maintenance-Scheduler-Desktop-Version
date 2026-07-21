@@ -146,3 +146,4 @@ D:\Github\Engineering-Maintenance-Scheduler-Desktop-Version\Eng Maintenance Sche
 D:\Github\Engineering-Maintenance-Scheduler-Desktop-Version\Eng Maintenance Scheduler\Eng Maintenance Scheduler\obj\Debug\net8.0-windows\Eng Maintenance Scheduler.pdb
 D:\Github\Engineering-Maintenance-Scheduler-Desktop-Version\Eng Maintenance Scheduler\Eng Maintenance Scheduler\obj\Debug\net8.0-windows\Eng Maintenance Scheduler.genruntimeconfig.cache
 D:\Github\Engineering-Maintenance-Scheduler-Desktop-Version\Eng Maintenance Scheduler\Eng Maintenance Scheduler\obj\Debug\net8.0-windows\ref\Eng Maintenance Scheduler.dll
+D:\Github\Engineering-Maintenance-Scheduler-Desktop-Version\Eng Maintenance Scheduler\Eng Maintenance Scheduler\obj\Debug\net8.0-windows\Eng Maintenance Scheduler.sourcelink.json

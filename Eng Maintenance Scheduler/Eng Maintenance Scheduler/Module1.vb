@@ -9,6 +9,8 @@ Module Module1
     Public cnTest As String = "Data Source=172.30.0.129; Initial Catalog=HPCommon; Integrated Security= False;TrustServerCertificate=True; UID= sapdb; Pwd= sapdb"
     Public cnSap As String = "Data Source=172.30.0.17;Initial Catalog= HPCommon;Integrated Security=False;TrustServerCertificate=True;UID=sapdb;PWD=sapdb"
     Public cnLogin As String = "Data Source=192.171.10.51;Initial Catalog= HPCommon;Integrated Security=False;TrustServerCertificate=True;UID=sapdb;PWD=sapdb"
+    Public cnHist As String = "Data Source=192.171.11.106;Initial Catalog= db_MacroHealth;Integrated Security=False;TrustServerCertificate=True;UID=sapdb;PWD=sapdb"
+    Public cnHistTest As String = "Data Source=192.171.11.106;Initial Catalog= db_MacroHealth_DevEnv;Integrated Security=False;TrustServerCertificate=True;UID=sapdb;PWD=sapdb"
 
     Public isDebug As Boolean = False 'Set to true to enable debug mode, which will use the test database and show additional debug information
 
